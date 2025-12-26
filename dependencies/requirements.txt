@@ -4,4 +4,4 @@ selenium
 
 
 
-#for installing the dependencies execute the command: "pip install -r requirements.txt"
+#for installing the dependencies execute the command: "pip install -r requirements.txt".
